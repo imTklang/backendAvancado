@@ -1,0 +1,3 @@
+com/example/frankenstein/security/SecurityIntegrationTest.class
+com/example/frankenstein/repository/AuthorRepositoryTest.class
+com/example/frankenstein/service/AuthorServiceTest.class
